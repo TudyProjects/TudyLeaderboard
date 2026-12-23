@@ -1,0 +1,42 @@
+# TudyLeaderboard Yapılandırması (MiniMessage formatı desteklenir)
+
+cache:
+  refresh-interval-seconds: 60
+  max-pages: 10
+
+gui:
+  title: "<gray>Sıralama · <aqua><category></aqua></gray>"
+  filler-material: "GRAY_STAINED_GLASS_PANE"
+  prev-page-material: "ARROW"
+  prev-page-name: "<white>← Önceki Sayfa</white>"
+  next-page-material: "ARROW"
+  next-page-name: "<white>Sonraki Sayfa →</white>"
+  search-material: "OAK_SIGN"
+  search-name: "<aqua>Ara</aqua>"
+  search-lore:
+    - "<gray>Oyuncu aramak için tıkla.</gray>"
+  refresh-material: "TARGET"
+  refresh-name: "<aqua>Yenile</aqua>"
+  refresh-lore:
+    - "<gray>Sıralamayı şimdi güncelle.</gray>"
+
+sounds:
+  enabled: true
+  gui-open:
+    sound: "BLOCK_CHEST_OPEN"
+    volume: 0.6
+    pitch: 1.2
+  gui-click:
+    sound: "UI_BUTTON_CLICK"
+    volume: 0.7
+    pitch: 1.1
+  error:
+    sound: "ENTITY_VILLAGER_NO"
+    volume: 0.8
+    pitch: 1.0
+
+# Otomatik Güncelleme (GitHub Releases)
+auto-update: false
+update-checker:
+  enabled: true
+  github-repo: "TudyProjects/TudyLeaderboard"

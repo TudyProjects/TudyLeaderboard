@@ -1,0 +1,27 @@
+# TudyLeaderboard Mesaj Yapılandırması
+# type: CHAT | ACTIONBAR | TITLE
+
+messages:
+  only-players:
+    type: CHAT
+    text: "<gray>Bu komut sadece oyuncular tarafından kullanılabilir.</gray>"
+
+  no-permission:
+    type: CHAT
+    text: "<gray>Bu komutu kullanmak için yetkin yok.</gray>"
+
+  search-not-found:
+    type: ACTIONBAR
+    text: "<white><target></white> <gray>adlı oyuncu bu sıralamada bulunamadı.</gray>"
+
+  search-result:
+    type: CHAT
+    text: "<white><target></white> <gray>- <category>:</gray> <aqua><value></aqua> <gray>(#<rank>)</gray>"
+
+  refreshed:
+    type: ACTIONBAR
+    text: "<gray>Sıralama verileri güncellendi.</gray>"
+
+  reloaded:
+    type: CHAT
+    text: "<gray>TudyLeaderboard yapılandırması ve mesajları yenilendi.</gray>"

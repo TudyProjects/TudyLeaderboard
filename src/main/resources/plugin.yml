@@ -1,0 +1,24 @@
+name: TudyLeaderboard
+version: '${version}'
+main: com.tudysmp.tudyleaderboard.TudyLeaderboardPlugin
+api-version: '26.4.1'
+softdepend: [Vault, TudyStatistic]
+description: TudySMP için çok kategorili GUI sıralama ve oyuncu arama eklentisi.
+authors:
+  - TudySMP
+commands:
+  leaderboard:
+    description: Sunucu sıralama menüsünü açar.
+    aliases: [siralama, lb]
+    usage: /leaderboard [kategori]
+  baltop:
+    description: Para sıralamasını açar.
+    aliases: [zenginler, paratop]
+    usage: /baltop
+  tudyleaderboard:
+    description: TudyLeaderboard yönetim komutu.
+    usage: /tudyleaderboard reload
+permissions:
+  tudyleaderboard.admin:
+    description: TudyLeaderboard yönetim ve reload yetkisi.
+    default: op
