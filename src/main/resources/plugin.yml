@@ -5,7 +5,7 @@ api-version: '26.4.1'
 softdepend: [Vault, TudyStatistic]
 description: TudySMP için çok kategorili GUI sıralama ve oyuncu arama eklentisi.
 authors:
-  - TudySMP
+  - tudy314
 commands:
   leaderboard:
     description: Sunucu sıralama menüsünü açar.
