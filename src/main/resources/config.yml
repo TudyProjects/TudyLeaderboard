@@ -1,4 +1,6 @@
 # TudyLeaderboard Yapılandırması (MiniMessage formatı desteklenir)
+# Language: en (English) | tr (Türkçe)
+locale: en
 
 cache:
   refresh-interval-seconds: 60

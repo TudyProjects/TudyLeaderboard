@@ -1,0 +1,34 @@
+# TudyLeaderboard Messages (English)
+# type: CHAT | ACTIONBAR | TITLE
+
+messages:
+  only-players:
+    type: CHAT
+    text: "<gray>This command can only be used by players.</gray>"
+
+  no-permission:
+    type: CHAT
+    text: "<gray>You do not have permission to use this command.</gray>"
+
+  search-not-found:
+    type: ACTIONBAR
+    text: "<white><target></white> <gray>was not found on this leaderboard.</gray>"
+
+  search-result:
+    type: CHAT
+    text: "<white><target></white> <gray>is ranked <aqua>#<rank></aqua> in <white><category></white> (<aqua><value></aqua>).</gray>"
+
+  refreshed:
+    type: ACTIONBAR
+    text: "<gray>Leaderboard refreshed.</gray>"
+
+  reloaded:
+    type: CHAT
+    text: "<gray>TudyLeaderboard configuration and messages reloaded.</gray>"
+
+dialog:
+  search-title: "<aqua>ꜱᴇᴀʀᴄʜ ᴘʟᴀʏᴇʀ · <category></aqua>"
+  search-body: "<gray>Enter the player name to look up their rank:</gray>"
+  search-input: "<white>Player Name</white>"
+  search-button: "<green>Search</green>"
+  cancel-button: "<red>Cancel</red>"

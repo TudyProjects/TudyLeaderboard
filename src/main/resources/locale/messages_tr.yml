@@ -25,3 +25,10 @@ messages:
   reloaded:
     type: CHAT
     text: "<gray>TudyLeaderboard yapılandırması ve mesajları yenilendi.</gray>"
+
+dialog:
+  search-title: "<aqua>ᴏʏᴜɴᴄᴜ ᴀʀᴀ · <category></aqua>"
+  search-body: "<gray>Sıralamasını görmek istediğin oyuncunun adını yaz:</gray>"
+  search-input: "<white>Oyuncu Adı</white>"
+  search-button: "<green>Ara</green>"
+  cancel-button: "<red>İptal</red>"

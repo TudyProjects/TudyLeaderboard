@@ -175,22 +175,25 @@ public final class LeaderboardGuiService {
 
     public void openSearchDialog(Player player, LeaderboardCategory category, int returnPage) {
         Dialog dialog = Dialog.create(builder -> builder.empty()
-                .base(DialogBase.builder(Component.text("Oyuncu Ara · " + category.upperTitle(), NamedTextColor.AQUA))
+                .base(DialogBase.builder(messageService.parse(
+                                messageService.getString("dialog.search-title", "<aqua>ꜱᴇᴀʀᴄʜ ᴘʟᴀʏᴇʀ · <category></aqua>"),
+                                Placeholder.unparsed("category", category.upperTitle())
+                        ))
                         .canCloseWithEscape(true)
                         .pause(false)
                         .afterAction(DialogBase.DialogAfterAction.CLOSE)
                         .body(List.of(DialogBody.plainMessage(
-                                Component.text("Sıralamasını görmek istediğin oyuncunun adını yaz:", NamedTextColor.GRAY)
+                                messageService.parse(messageService.getString("dialog.search-body", "<gray>Enter the player name to look up their rank:</gray>"))
                         )))
                         .inputs(List.of(
-                                DialogInput.text("player_name", Component.text("Oyuncu Adı", NamedTextColor.WHITE))
+                                DialogInput.text("player_name", messageService.parse(messageService.getString("dialog.search-input", "<white>Player Name</white>")))
                                         .width(200)
                                         .maxLength(32)
                                         .build()
                         ))
                         .build())
                 .type(DialogType.confirmation(
-                        ActionButton.builder(Component.text("Ara", NamedTextColor.GREEN))
+                        ActionButton.builder(messageService.parse(messageService.getString("dialog.search-button", "<green>Search</green>")))
                                 .width(120)
                                 .action(DialogAction.customClick(
                                         (view, audience) -> {
@@ -203,7 +206,7 @@ public final class LeaderboardGuiService {
                                         ClickCallback.Options.builder().uses(1).build()
                                 ))
                                 .build(),
-                        ActionButton.builder(Component.text("İptal", NamedTextColor.RED))
+                        ActionButton.builder(messageService.parse(messageService.getString("dialog.cancel-button", "<red>Cancel</red>")))
                                 .width(120)
                                 .action(DialogAction.customClick(
                                         (view, audience) -> {
